@@ -1,0 +1,18 @@
+package com.todo.daily_task.service;
+
+import org.springframework.stereotype.Service;
+
+import com.sun.tools.javac.comp.Todo;
+import com.todo.daily_task.repository.TodoRepository;
+
+import lombok.RequiredArgsConstructor;
+@Service
+@RequiredArgsConstructor
+public abstract class TodoServiceImpl implements TodoService{
+
+	private final TodoRepository todoRepository;
+	
+	public Todo saveTodo(Todo todo) {
+		return todoRepository.save(todo);
+	}
+}

@@ -1,0 +1,9 @@
+package com.flowtech.eventhub_spring_boot_backend.exception;
+
+import org.springframework.web.bind.annotation.RestControllerAdvice;
+
+@RestControllerAdvice
+public class EventHubExceptionHandler {
+
+	
+}

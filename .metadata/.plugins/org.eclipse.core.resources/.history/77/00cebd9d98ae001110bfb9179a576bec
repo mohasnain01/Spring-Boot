@@ -1,0 +1,15 @@
+package com.todo.daily_task.service;
+
+import com.todo.daily_task.entity.Todo;
+import com.todo.daily_task.repository.TodoRepository;
+
+public class todoServcie implements TodoService{
+	
+
+	private final TodoRepository todoRepository;
+	
+	public Todo saveTodo(Todo todo) {
+		return todoRepository.save(todo);
+	}
+
+}

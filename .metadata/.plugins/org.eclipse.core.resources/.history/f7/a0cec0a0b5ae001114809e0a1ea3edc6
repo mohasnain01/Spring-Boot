@@ -1,0 +1,17 @@
+package com.todo.daily_task.service;
+
+import java.util.List;
+import com.todo.daily_task.entity.Todo;
+
+public interface TodoService {
+
+	Todo saveTodo (Todo todo);
+	
+	List<Todo> getAllTodo();
+	
+	Todo getTodoById(Long Id);
+	
+	Todo updateTodo(Long id, Todo todo);
+	
+	String deleteTodo(Long id);
+}

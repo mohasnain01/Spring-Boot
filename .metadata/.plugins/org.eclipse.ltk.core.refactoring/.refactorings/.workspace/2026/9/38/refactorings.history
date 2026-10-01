@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;spring-security&apos; to &apos;spring-security-basic&apos;&#x0D;&#x0A;- Original element: &apos;spring-security&apos;&#x0D;&#x0A;- Renamed element: &apos;spring-security&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;spring-security&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=spring-security" name="spring-security-basic" references="true" stamp="1789545186618" version="1.0"/>
+</session>
