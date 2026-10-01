@@ -1,9 +1,0 @@
-package com.todo.daily_task.repository;
-
-import com.todo.daily_task.entity.Todo;
-
-public interface TodoRepository  extends JpaRepository<Todo, Long>{
-
-	Todo save(Todo todo);
-
-}

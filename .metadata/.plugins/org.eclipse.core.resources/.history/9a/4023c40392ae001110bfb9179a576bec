@@ -1,5 +1,0 @@
-package com.todo.daily_task.repository;
-
-public class TodoRepository {
-	
-}
