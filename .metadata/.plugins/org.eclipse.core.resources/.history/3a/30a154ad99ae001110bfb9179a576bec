@@ -1,0 +1,10 @@
+package com.todo.daily_task.service;
+
+import com.todo.daily_task.entity.Todo;
+
+public interface TodoService {
+
+	Todo saveTodod (Todo todo);
+	
+	
+}

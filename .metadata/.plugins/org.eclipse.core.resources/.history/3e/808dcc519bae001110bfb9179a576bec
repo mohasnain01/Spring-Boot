@@ -1,0 +1,15 @@
+package com.todo.daily_task.entity;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import lombok.Data;
+
+@Entity
+@Data
+
+public class Todo {
+	@Id
+	private Long id;
+	private String title;
+	private String discription;
+	private String status;
+}

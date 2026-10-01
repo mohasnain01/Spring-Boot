@@ -1,0 +1,14 @@
+
+
+import lombok.Data;
+
+@Data
+@Entity
+public class Todo {
+	@Id
+	private Long id;
+	private String title;
+	private String discription;
+	private String status;
+
+}
