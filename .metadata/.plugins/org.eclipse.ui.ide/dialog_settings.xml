@@ -32,11 +32,8 @@
 		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
 		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
 		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="D:\PRACTICE\rest-api"/>
 			<item value="D:\Spring-boot\eventhub-spring-boot-backend"/>
-			<item value="D:\Spring-boot\daily-task"/>
-			<item value="D:\Spring-boot\spring-core-technology"/>
-			<item value="D:\Spring-boot\spring-data-jpa-mapping"/>
-			<item value="D:\Spring-boot\spring-boot-rest-api-crud"/>
 		</list>
 		<section name="SmartImportWizard.dialogBounds">
 			<item key="DIALOG_X_ORIGIN" value="249"/>
